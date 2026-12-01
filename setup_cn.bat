@@ -20,6 +20,7 @@ Exit /b
 Echo 汉化GitHub Desktop
 Echo 获取最新版: https://github.com/lgw88/CN-GitHub-Desktop
 
+Call :RestoreCN	app-3.7.1
 Call :RestoreCN	app-3.7.0
 Call :RestoreCN	app-3.6.11
 Call :RestoreCN	app-3.6.10
